@@ -1,0 +1,74 @@
+
+# Symfony Framework
+###> symfony/framework-bundle ###
+/.env.local
+/.env.local.php
+/.env.*.local
+/config/secrets/prod/prod.decrypt.private.php
+/public/bundles/
+/var/
+/vendor/
+###< symfony/framework-bundle ###
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+/var/data.db
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+/var/log/
+
+# Cache
+/var/cache/
+/var/sessions/
+
+# Composer
+composer.phar
+/vendor/
+
+# Node.js (if using frontend assets)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build artifacts
+/public/build/
+/public/bundles/
+
+# Testing
+/phpunit.xml
+/.phpunit.result.cache
+/coverage/
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# API Platform specific
+/var/cache/
+/var/logs/
+
+# Docker
+docker-compose.override.yml
